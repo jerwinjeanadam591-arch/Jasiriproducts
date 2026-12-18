@@ -16,9 +16,14 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Jasiri Honey Petroleum Jelly",
-  "description": "A petroleum jelly skin-care product enriched with honey and beeswax.",
+  "description": "Jasiri Honey Petroleum Jelly is a petroleum jelly skin-care product enriched with honey and beeswax.",
   "category": "Personal skin care",
-  "image": "https://jerwinjeanadam591-arch.github.io/Jasiriproducts/images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Showcase.png",
+  "image": [
+    "https://jerwinjeanadam591-arch.github.io/Jasiriproducts/images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Showcase.png",
+    "https://jerwinjeanadam591-arch.github.io/Jasiriproducts/images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display.png",
+    "https://jerwinjeanadam591-arch.github.io/Jasiriproducts/images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display%20%281%29.png",
+    "https://jerwinjeanadam591-arch.github.io/Jasiriproducts/images/jasiri-products/Stacked%20Honey%20Petroleum%20Jelly%20Jars.png"
+  ],
   "brand": {
     "@type": "Brand",
     "name": "Jasiri"
@@ -37,6 +42,15 @@
     .jelly-copy ul { padding-left: 20px; margin-bottom: 24px; }
     .jelly-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .jelly-note { margin-top: 20px; font-size: 14px !important; color: #666; }
+    .jelly-info { margin-top: 56px; }
+    .jelly-info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+    .jelly-info-card { height: 100%; padding: 24px; border: 1px solid #e8e8e8; border-radius: 12px; }
+    .jelly-info-card h2, .jelly-gallery h2 { margin: 0 0 14px; }
+    .jelly-info-card p, .jelly-info-card li { font-size: 15px; line-height: 1.7; }
+    .jelly-gallery { margin-top: 56px; }
+    .jelly-gallery figure { height: 100%; margin: 0; padding: 12px; border: 1px solid #e8e8e8; border-radius: 12px; }
+    .jelly-gallery img { width: 100%; height: auto; border-radius: 8px; }
+    .jelly-gallery figcaption { padding: 12px 4px 2px; font-weight: 600; }
     @media (max-width: 767px) { .jelly-card { grid-template-columns: 1fr; gap: 24px; } }
 </style>
 </head>
@@ -49,12 +63,12 @@
             <div class="jelly-copy">
                 <p class="sub-title-shape-left section_title-subheading">Jasiri personal care</p>
                 <h1>Honey Petroleum Jelly</h1>
-                <p>A rich, everyday skin-care jelly made with petroleum jelly and enriched with honey and beeswax. It brings Jasiri's bee-inspired care into an easy-to-use personal-care product.</p>
+                <p>A rich, everyday skin-care jelly made with petroleum jelly and enriched with honey and beeswax. The familiar jelly texture makes it a simple addition to a personal-care routine.</p>
                 <ul>
                     <li><strong>Product:</strong> Jasiri Honey Petroleum Jelly</li>
                     <li><strong>Formulation:</strong> Petroleum jelly enriched with honey and beeswax</li>
                     <li><strong>Category:</strong> Personal skin care</li>
-                    <li><strong>Use:</strong> For external skin care; follow the directions on the product label.</li>
+                    <li><strong>Use:</strong> External skin care; follow the directions on the product label.</li>
                     <li><strong>Pack sizes and availability:</strong> Please contact Jasiri for current options.</li>
                 </ul>
                 <div class="jelly-actions">
@@ -64,17 +78,57 @@
                 <p class="jelly-note">For cosmetic use only. Check the product label for the complete ingredient list and directions. This product is not presented as a medicine or treatment.</p>
             </div>
         </article>
-        <div class="row mt-5" aria-label="Honey Petroleum Jelly product gallery">
-            <div class="col-md-4 mb-4">
-                <img class="img-fluid rounded" src="images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display.png" alt="Jasiri Honey Petroleum Jelly product display">
+        <section class="jelly-info" aria-label="Honey Petroleum Jelly information">
+            <div class="jelly-info-grid">
+                <article class="jelly-info-card">
+                    <h2>About the formulation</h2>
+                    <p>The product combines a petroleum jelly base with honey and beeswax. Refer to the jar label for the complete ingredient declaration.</p>
+                </article>
+                <article class="jelly-info-card">
+                    <h2>Everyday skin care</h2>
+                    <p>Petroleum jelly is commonly used in skin-care products to help form a protective layer that reduces moisture loss. This product is for cosmetic care, not medical treatment.</p>
+                </article>
+                <article class="jelly-info-card">
+                    <h2>How to use</h2>
+                    <p>Apply externally as directed on the package. Avoid contact with eyes and mouth. If you are sensitive to honey or beeswax, review the label before use; stop using if irritation occurs.</p>
+                </article>
+                <article class="jelly-info-card">
+                    <h2>Sizes and ordering</h2>
+                    <p>For current pack sizes, pricing, and retail or bulk availability, contact Jasiri Products directly.</p>
+                    <a href="https://wa.me/255627980034?text=Hello%20Jasiri%20Products%2C%20please%20share%20Honey%20Petroleum%20Jelly%20pack%20sizes%2C%20pricing%2C%20and%20availability.">Ask about this product</a>
+                </article>
             </div>
-            <div class="col-md-4 mb-4">
-                <img class="img-fluid rounded" src="images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display%20%281%29.png" alt="Jasiri Honey Petroleum Jelly packaging">
+        </section>
+        <section class="jelly-gallery" aria-labelledby="jelly-gallery-title">
+            <h2 id="jelly-gallery-title">Product gallery</h2>
+            <p>Explore more views of Jasiri Honey Petroleum Jelly and its packaging.</p>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <figure>
+                        <a href="images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display.png" target="_blank" rel="noopener">
+                            <img src="images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display.png" alt="Jasiri Honey Petroleum Jelly product display" loading="lazy" decoding="async">
+                        </a>
+                        <figcaption>Honey Petroleum Jelly product display</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <figure>
+                        <a href="images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display%20%281%29.png" target="_blank" rel="noopener">
+                            <img src="images/jasiri-products/Honey%20Petroleum%20Jelly%20Product%20Display%20%281%29.png" alt="Jasiri Honey Petroleum Jelly product packaging" loading="lazy" decoding="async">
+                        </a>
+                        <figcaption>Product packaging</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <figure>
+                        <a href="images/jasiri-products/Stacked%20Honey%20Petroleum%20Jelly%20Jars.png" target="_blank" rel="noopener">
+                            <img src="images/jasiri-products/Stacked%20Honey%20Petroleum%20Jelly%20Jars.png" alt="Jasiri Honey Petroleum Jelly jars" loading="lazy" decoding="async">
+                        </a>
+                        <figcaption>Jars and product range</figcaption>
+                    </figure>
+                </div>
             </div>
-            <div class="col-md-4 mb-4">
-                <img class="img-fluid rounded" src="images/jasiri-products/Stacked%20Honey%20Petroleum%20Jelly%20Jars.png" alt="Jasiri Honey Petroleum Jelly jars">
-            </div>
-        </div>
+        </section>
     </div>
 </main>
 </body>
